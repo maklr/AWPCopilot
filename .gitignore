@@ -1,0 +1,45 @@
+# /Users/marwin/Documents/Thesis/awpcopilot/.gitignore
+###############################################################################
+# 1. Python-Bytecode & virtuelle Umgebungen
+###############################################################################
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.env
+
+###############################################################################
+# 2. Build-/Packaging-Artefakte
+###############################################################################
+build/
+dist/
+*.egg-info/
+*.wheel
+.coverage
+htmlcov/
+# Die fertige macOS-App behalten
+!dist/*.app/**
+
+###############################################################################
+# 3. Projektdaten & große Ablagen
+###############################################################################
+zero_frameworks/
+**/user_upload*
+awpcopilot/data/
+awpcopilot/data/framework/
+
+###############################################################################
+# 4. Sonstiges
+###############################################################################
+.DS_Store
+poetry.lock
+
+
+awpcopilot/workflows/stages/zero_old_stage03_relevance_filtering copy
+awpcopilot/workflows/stages/zero_old_stage01_scope_definition copy
+awpcopilot/tests
+
+
+env.b64
+eval.txt
+scope.txt

@@ -1,0 +1,42 @@
+[project]
+name = "awpcopilot"
+version = "0.1.0"
+description = "Artefact for Master's Thesis 'Leveraging AI to enhance cybersecurity risk coverage: A design science approach."
+authors = [
+    { name = "Marwin Kloefer", email = "maklo119@hhu.de" }
+]
+readme = "README.md"
+requires-python = "^3.12"
+
+dependencies = [
+    "docling==2.41.0",
+    "pymupdf==1.26.3",
+    "langchain==0.3.26",
+    "langchain_chroma==0.2.4",
+    "langchain_community==0.3.27",
+    "langchain_core==0.3.68",
+    "langchain_ollama==0.3.4",
+    "langchain_openai==0.3.28",
+    "langdetect==1.0.9",
+    "pandas==2.3.1",
+    "pdfplumber==0.11.7",
+    "Pillow==11.3.0",
+    "pydantic==2.11.7",
+    "pydantic_settings==2.10.1",
+    "PySide6==6.9.1",
+    "pytesseract==0.3.13",
+    "python-slugify==8.0.4",
+    "platformdirs==4.2.2"
+]
+
+[project.scripts]
+awpcopilot = "awpcopilot.awpcopilot_launcher:run"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+[tool.poetry.group.dev.dependencies]
+pyinstaller = "^6.14.2"

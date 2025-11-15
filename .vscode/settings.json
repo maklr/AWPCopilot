@@ -1,0 +1,20 @@
+{
+  // hide __pycache__ folders entirely
+  "files.exclude": {
+    "**/__pycache__": true,
+    // if you also want to hide any .pyc files:
+    "**/*.pyc": true,
+    // hide all __init__.py files
+    "**/__init__.py": true,
+    //"**/*.spec": true,
+    //"**/dist": true,
+    //"**/build": true,
+    "**/.gitattributes": true,
+    "**/.python-version": true,
+    "**/poetry.lock": true,
+    
+  },
+  "cSpell.words": [
+    "worksteps"
+  ]
+}

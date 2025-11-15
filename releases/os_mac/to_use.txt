@@ -1,0 +1,5 @@
+move app to applications 
+/Applications/AWPCopilot.app/Contents/MacOS/awpcopilot
+
+or open it where you have downloaded it
+./AWPCopilot.app/Contents/MacOS/awpcopilot

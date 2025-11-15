@@ -1,0 +1,1 @@
+The app supports NIST CSF 2.0 and ISO/IEC 27001 and 27002. Only NIST content is included here. ISO standards are copyrighted and cannot be redistributed. To use the ISO features, provide your own licensed copy of ISO-27002_en.pdf and upload it in the app.
